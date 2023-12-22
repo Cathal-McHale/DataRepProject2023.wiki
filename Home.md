@@ -1,0 +1,2 @@
+Welcome to the DataRepProject2023 wiki!
+This is my simple Event manager website built following the MERN stack. In this app when you load it up you are greeted at the home page with a slideshow and options to view current events or add them. you can create events by going to the create event page, view it in the view event but you can also edit and delete events on your timeline as you please. when creating an event use the calendar to pick a date and view it stored in the server as well, using bootstrap i was able to have the calendar feature and more.
